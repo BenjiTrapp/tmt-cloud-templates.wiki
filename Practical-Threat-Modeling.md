@@ -1,5 +1,3 @@
-# Practical Threat Modeling
-
 Welcome - This guide will be focussing on how to do threat modeling and
 will be using Microsoft's [MSTMT
 app](https://docs.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-getting-started).
